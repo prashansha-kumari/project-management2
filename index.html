@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Code Progress Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>🚀 Code Progress Tracker</h1>
+
+        <div class="dashboard">
+
+            <div class="card">
+                <h3>Total Tasks</h3>
+                <p id="totalTasks">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Completed</h3>
+                <p id="completedTasks">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Pending</h3>
+                <p id="pendingTasks">0</p>
+            </div>
+
+        </div>
+
+        <div class="progress-section">
+            <h3>Project Progress</h3>
+
+            <div class="progress-bar">
+                <div id="progress"></div>
+            </div>
+
+            <p id="progressText">0%</p>
+        </div>
+
+        <div class="health">
+            <h3>Project Health:</h3>
+            <span id="healthStatus">🔴 Critical</span>
+        </div>
+
+        <div class="form">
+
+            <input
+                type="text"
+                id="taskInput"
+                placeholder="Enter Task Name"
+            >
+
+            <input
+                type="date"
+                id="deadlineInput"
+            >
+
+            <button onclick="addTask()">
+                Add Task
+            </button>
+
+        </div>
+
+        <input
+            type="text"
+            id="search"
+            placeholder="Search Task..."
+            onkeyup="searchTask()"
+        >
+
+        <ul id="taskList"></ul>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
